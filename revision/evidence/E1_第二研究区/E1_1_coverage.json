@@ -1,0 +1,28 @@
+{
+  "domain": "hailiutu",
+  "hydrobasins_level": 8,
+  "hybas_id": 4080517140,
+  "area_albers_km2": 2555.7,
+  "crop_shape": [
+    3011,
+    1862
+  ],
+  "crop_transform": [
+    310471.81778461544,
+    30.0,
+    0.0,
+    4176298.137463526,
+    0.0,
+    -30.0
+  ],
+  "mask_cells": 2839717,
+  "fabdem_valid_in_mask": 2839717,
+  "fabdem_nodata_in_mask": 0,
+  "fabdem_min": 1022.0,
+  "fabdem_max": 1478.2596435546875,
+  "dali30_valid_frac_pct": 0.0,
+  "landcover_valid_frac_pct": 0.0,
+  "landcover_class_counts": {
+    "0": 2839717
+  }
+}

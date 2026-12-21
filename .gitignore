@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.work/
+.pytest_cache/
+*.tif
+*.tiff
+*.npz
+*.npy
+*.ovr
+*.log

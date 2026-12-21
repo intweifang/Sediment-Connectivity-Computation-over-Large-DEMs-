@@ -1,0 +1,122 @@
+[
+  {
+    "tag": "B0",
+    "km": "B0",
+    "truncated": false,
+    "window_shape": [
+      2837,
+      4855
+    ],
+    "n_valid_window": 7545539,
+    "n_target_window": 21318,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545539,
+    "n_reporting_finite_ic": 7422295,
+    "n_reporting_target": 21318,
+    "ic_mean": -5.4198938104255365,
+    "ic_median": -5.546462687092914,
+    "ic_std": 0.7872537272896666,
+    "filled_reporting": 202973,
+    "elapsed_s": 75.0
+  },
+  {
+    "tag": "5km",
+    "km": 5,
+    "truncated": false,
+    "window_shape": [
+      3170,
+      5188
+    ],
+    "n_valid_window": 10273328,
+    "n_target_window": 33633,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545539,
+    "n_reporting_finite_ic": 7495569,
+    "n_reporting_target": 21353,
+    "ic_mean": -5.421634070034884,
+    "ic_median": -5.5482256644035814,
+    "ic_std": 0.7862231585062642,
+    "filled_reporting": 203297,
+    "elapsed_s": 102.8
+  },
+  {
+    "tag": "10km",
+    "km": 10,
+    "truncated": false,
+    "window_shape": [
+      3503,
+      5521
+    ],
+    "n_valid_window": 12785839,
+    "n_target_window": 52572,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545539,
+    "n_reporting_finite_ic": 7519882,
+    "n_reporting_target": 21363,
+    "ic_mean": -5.424294047427455,
+    "ic_median": -5.550611584007934,
+    "ic_std": 0.7866306623757036,
+    "filled_reporting": 203297,
+    "elapsed_s": 130.1
+  },
+  {
+    "tag": "15km",
+    "km": 15,
+    "truncated": false,
+    "window_shape": [
+      3836,
+      5855
+    ],
+    "n_valid_window": 15300170,
+    "n_target_window": 70154,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545539,
+    "n_reporting_finite_ic": 7522986,
+    "n_reporting_target": 21354,
+    "ic_mean": -5.424757077703724,
+    "ic_median": -5.551022610800176,
+    "ic_std": 0.7867584625434331,
+    "filled_reporting": 203297,
+    "elapsed_s": 160.6
+  },
+  {
+    "tag": "20km",
+    "km": 20,
+    "truncated": false,
+    "window_shape": [
+      4169,
+      6188
+    ],
+    "n_valid_window": 17854017,
+    "n_target_window": 95050,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545537,
+    "n_reporting_finite_ic": 7522987,
+    "n_reporting_target": 21352,
+    "ic_mean": -5.424757626100637,
+    "ic_median": -5.551007512996261,
+    "ic_std": 0.7868505096928434,
+    "filled_reporting": 203297,
+    "elapsed_s": 185.3
+  },
+  {
+    "tag": "30km",
+    "km": 30,
+    "truncated": false,
+    "window_shape": [
+      4835,
+      6855
+    ],
+    "n_valid_window": 23050993,
+    "n_target_window": 122797,
+    "n_reporting_cells": 7546669,
+    "n_reporting_valid": 7545541,
+    "n_reporting_finite_ic": 7522979,
+    "n_reporting_target": 21363,
+    "ic_mean": -5.425251779922789,
+    "ic_median": -5.551492024146376,
+    "ic_std": 0.7869210128910509,
+    "filled_reporting": 203297,
+    "elapsed_s": 238.7
+  }
+]

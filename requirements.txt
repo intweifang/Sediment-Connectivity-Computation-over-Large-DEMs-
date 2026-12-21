@@ -1,0 +1,10 @@
+numpy
+scipy
+numba
+rasterio
+geopandas
+pandas
+matplotlib
+psutil
+PyYAML
+affine

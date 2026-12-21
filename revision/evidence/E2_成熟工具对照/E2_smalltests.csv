@@ -1,0 +1,16 @@
+﻿case,test,observed,expected
+orth_chain,"A_none_expected [1,2,3,4]","[1.0, 2.0, 3.0, 4.0]","[1, 2, 3, 4]"
+orth_chain,"A_weight_expected [10,30,60,100]","[10.0, 30.0, 60.0, 100.0]","[10, 30, 60, 100]"
+orth_chain,"D_none_expected [3,2,1,0]","[3.0, 2.0, 1.0, 0.0]","[3, 2, 1, 0]"
+orth_chain,"D_weight_expected [60,50,30,0] (channel weight ignored)","[60.0, 50.0, 30.0, 0.0]","[60, 50, 30, 0]"
+diag_chain,D_none_diagonal n*sqrt2,"[9.8995, 8.4853, 7.0711, 5.6569, 4.2426, 2.8284, 1.4142, 0.0]","[9.8995, 8.4853, 7.0711, 5.6569, 4.2426, 2.8284, 1.4142, 0.0]"
+diag_chain,D_weight2_diagonal sum weights=2n,"[14.0, 12.0, 10.0, 8.0, 6.0, 4.0, 2.0, 0.0]","[14.0, 12.0, 10.0, 8.0, 6.0, 4.0, 2.0, 0.0]"
+y_confluence,"A at (1,2) inclusive sum=15",15.0,15.0
+y_confluence,"A at (1,1) inclusive sum=10",10.0,10.0
+y_confluence,"D at (1,1)=4",4.0,4.0
+y_confluence,"D at (1,0)=7",7.0,7.0
+y_confluence,"D at (0,1)=6",6.0,6.0
+y_confluence,"D at (0,0)=8",8.0,8.0
+target_absorption,"D at (1,1) stops at first target (1,3)=9",9.0,9.0
+target_absorption,"D at (1,2)=5",5.0,5.0
+flow_dir,"interior cell (1,1) points SE=7",7,7

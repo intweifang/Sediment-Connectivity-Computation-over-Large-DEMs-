@@ -1,0 +1,3 @@
+﻿domain,n_valid_cells,area_km2,elev_min_m,elev_max_m,elev_mean_m,relief_max_minus_min_m,slope_mean_clipped,slope_std_clipped,slope_low_lt_0.005_pct,slope_mean_raw,cond_changed_cells,cond_changed_pct,cond_change_gt_1e-3_pct,cond_change_max_m,cond_change_median_positive_m,n_target_cells,target_area_km2,drainage_density_targetcell_km_per_km2,mean_path_to_target_m,cross_block_edges_512,cross_edge_share_512,n_flow_edges
+Hailiutu,2839717,2555.7,1022.0,1478.3,1269.4,456.3,0.0203,0.0257,23.049,0.0197,394884,13.91,13.835,12.9274,0.42382813,33552,30.2,0.394,2092.4,7496,0.0026,2838801
+DaliMiddle,3201704,2881.5,581.3,1479.9,1037.6,898.7,0.3738,0.1723,0.171,0.3738,66946,2.09,2.089,31.1276,1.05963135,25867,23.28,0.269,1470.1,7754,0.0024,3200780

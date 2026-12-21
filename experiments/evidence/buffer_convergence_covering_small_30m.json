@@ -1,0 +1,363 @@
+{
+  "experiment_id": "BUF-COV-20261102",
+  "label": "small_30m",
+  "source_dem": "<data>/30m.tif",
+  "boundary": "<data>/小_子洲大理河流域.shp",
+  "crs": "PROJCS[\"LP_Albers\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+  "crs_linear_unit": "metre",
+  "resolution_m": [
+    30.0,
+    30.0
+  ],
+  "threshold_domain_km2": 5.0,
+  "tolerances": {
+    "A_max_abs_m2": 1e-06,
+    "F_W_max_abs": 1e-09,
+    "F_S_max_abs": 1e-09,
+    "D_dn_max_abs": 1e-12,
+    "IC_max_abs": 1e-09,
+    "target_jaccard_min": 1.0,
+    "lost_reachable_max": 0,
+    "gained_reachable_max": 0
+  },
+  "ic_core_sha256": "5dcc587ee8953b685c065b6d80f024de4f4b077cb2e140ada2569a7c05a04904",
+  "buffers_km": [
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "reference_buffer_km": 20.0,
+  "truncated_any": false,
+  "status": "ok",
+  "runs": [
+    {
+      "buffer_km": 5.0,
+      "requested_bounds_m": [
+        379955.8,
+        3995482.395,
+        464372.476,
+        4032987.946
+      ],
+      "actual_bounds_m": [
+        379951.818,
+        3995488.137,
+        464371.818,
+        4032988.137
+      ],
+      "actual_window": [
+        10100,
+        8117,
+        2814,
+        1250
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        379951.81778461544,
+        0.0,
+        -30.0,
+        4032988.137463526
+      ],
+      "shape": [
+        1250,
+        2814
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 2525078,
+      "n_reporting_cells": 1357946,
+      "n_target_in_reporting": 11275,
+      "n_reporting_reachable": 1357946,
+      "valid_domain_sha256": "02b680063b6ac3b87adee274cd06561c157157ab1a35b47fe300ce78de6c073d",
+      "elapsed_s": 21.17,
+      "usable": true
+    },
+    {
+      "buffer_km": 10.0,
+      "requested_bounds_m": [
+        374960.767,
+        3990482.468,
+        469367.79,
+        4037983.811
+      ],
+      "actual_bounds_m": [
+        374941.818,
+        3990508.137,
+        469351.818,
+        4037998.137
+      ],
+      "actual_window": [
+        9933,
+        7950,
+        3147,
+        1583
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        374941.81778461544,
+        0.0,
+        -30.0,
+        4037998.137463526
+      ],
+      "shape": [
+        1583,
+        3147
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 3795771,
+      "n_reporting_cells": 1357946,
+      "n_target_in_reporting": 11275,
+      "n_reporting_reachable": 1357946,
+      "valid_domain_sha256": "49abbd7034ba70b74dfee4c97691bee731adb37629fc8f9e235a46b936c61b26",
+      "elapsed_s": 32.38,
+      "usable": true
+    },
+    {
+      "buffer_km": 15.0,
+      "requested_bounds_m": [
+        369965.735,
+        3985482.54,
+        474363.104,
+        4042979.677
+      ],
+      "actual_bounds_m": [
+        369961.818,
+        3985468.137,
+        474361.818,
+        4042978.137
+      ],
+      "actual_window": [
+        9767,
+        7784,
+        3480,
+        1917
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        369961.81778461544,
+        0.0,
+        -30.0,
+        4042978.137463526
+      ],
+      "shape": [
+        1917,
+        3480
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 5222138,
+      "n_reporting_cells": 1357946,
+      "n_target_in_reporting": 11275,
+      "n_reporting_reachable": 1357946,
+      "valid_domain_sha256": "5a7cf048c7c595eb831eb4a3eee2b83c476bc0ffa31fe8bc6487ad654ab706fc",
+      "elapsed_s": 43.2,
+      "usable": true
+    },
+    {
+      "buffer_km": 20.0,
+      "requested_bounds_m": [
+        364970.702,
+        3980482.613,
+        479358.418,
+        4047975.542
+      ],
+      "actual_bounds_m": [
+        364951.818,
+        3980488.137,
+        479341.818,
+        4047988.137
+      ],
+      "actual_window": [
+        9600,
+        7617,
+        3813,
+        2250
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        364951.81778461544,
+        0.0,
+        -30.0,
+        4047988.137463526
+      ],
+      "shape": [
+        2250,
+        3813
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 6814482,
+      "n_reporting_cells": 1357946,
+      "n_target_in_reporting": 11275,
+      "n_reporting_reachable": 1357946,
+      "valid_domain_sha256": "16b76f0cc9fcdea7c3607d304fc0c3f2d2d05ac7d837318898a5ba5d2460382b",
+      "elapsed_s": 56.75,
+      "usable": true
+    }
+  ],
+  "comparisons": [
+    {
+      "buffer_km": 5.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 1357946,
+      "A_max_abs": 0.0,
+      "A_rmse": 0.0,
+      "A_bias": 0.0,
+      "F_W_max_abs": 0.0,
+      "F_W_rmse": 0.0,
+      "F_W_bias": 0.0,
+      "F_S_max_abs": 0.0,
+      "F_S_rmse": 0.0,
+      "F_S_bias": 0.0,
+      "D_dn_max_abs": 0.0,
+      "D_dn_rmse": 0.0,
+      "D_dn_bias": 0.0,
+      "IC_max_abs": 0.0,
+      "IC_rmse": 0.0,
+      "IC_bias": 0.0,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": true,
+        "F_W": true,
+        "F_S": true,
+        "D_dn": true,
+        "IC": true,
+        "target": true,
+        "reachability": true
+      },
+      "converged": true
+    },
+    {
+      "buffer_km": 10.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 1357946,
+      "A_max_abs": 0.0,
+      "A_rmse": 0.0,
+      "A_bias": 0.0,
+      "F_W_max_abs": 0.0,
+      "F_W_rmse": 0.0,
+      "F_W_bias": 0.0,
+      "F_S_max_abs": 0.0,
+      "F_S_rmse": 0.0,
+      "F_S_bias": 0.0,
+      "D_dn_max_abs": 0.0,
+      "D_dn_rmse": 0.0,
+      "D_dn_bias": 0.0,
+      "IC_max_abs": 0.0,
+      "IC_rmse": 0.0,
+      "IC_bias": 0.0,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": true,
+        "F_W": true,
+        "F_S": true,
+        "D_dn": true,
+        "IC": true,
+        "target": true,
+        "reachability": true
+      },
+      "converged": true
+    },
+    {
+      "buffer_km": 15.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 1357946,
+      "A_max_abs": 0.0,
+      "A_rmse": 0.0,
+      "A_bias": 0.0,
+      "F_W_max_abs": 0.0,
+      "F_W_rmse": 0.0,
+      "F_W_bias": 0.0,
+      "F_S_max_abs": 0.0,
+      "F_S_rmse": 0.0,
+      "F_S_bias": 0.0,
+      "D_dn_max_abs": 0.0,
+      "D_dn_rmse": 0.0,
+      "D_dn_bias": 0.0,
+      "IC_max_abs": 0.0,
+      "IC_rmse": 0.0,
+      "IC_bias": 0.0,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": true,
+        "F_W": true,
+        "F_S": true,
+        "D_dn": true,
+        "IC": true,
+        "target": true,
+        "reachability": true
+      },
+      "converged": true
+    }
+  ],
+  "source_dem_hash": {
+    "algorithm": "sha256",
+    "scope": "whole file",
+    "value": "ef0532588e07fcaa5d2795766c5b0abc556cbf48264742862f56ec83e1740102"
+  },
+  "source_dem_hash_head": {
+    "algorithm": "sha256",
+    "scope": "first 1048576 bytes",
+    "value": "c26b70dcba71e1c08a29146eba339c7daf989675dc3820e4e8574d712087a755"
+  }
+}

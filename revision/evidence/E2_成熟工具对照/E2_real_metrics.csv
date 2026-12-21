@@ -1,0 +1,25 @@
+﻿case,component,n_common,rmse,mae,bias,max_abs,seconds,note
+dali_small_30m_w1,A,,,,,,0.549,external PyGeoprocessing component
+dali_small_30m_w1,F_W,,,,,,0.529,external PyGeoprocessing component
+dali_small_30m_w1,F_S,,,,,,0.572,external PyGeoprocessing component
+dali_small_30m_w1,A,1362639,0.0,0.0,0.0,0.0,0.5488147999858484,external PyGeoprocessing component
+dali_small_30m_w1,F_W,1362639,0.0,0.0,0.0,0.0,0.5292174000060186,external PyGeoprocessing component
+dali_small_30m_w1,F_S,1362639,9.231668581666058e-09,3.323624140883024e-10,2.2611988359175108e-10,5.960464477539062e-07,0.5715176000085194,external PyGeoprocessing component
+dali_small_30m_w1,D_dn,1342842,0.0,0.0,0.0,0.0,0.4194984000059776,external PyGeoprocessing component
+dali_small_30m_w1,IC,1331858,4.4643093511406456e-17,5.812795508205974e-18,2.0000937244127367e-19,8.881784197001252e-16,,IC synthesized from PGP components
+dali_small_30m_base,A,,,,,,0.531,external PyGeoprocessing component
+dali_small_30m_base,F_W,,,,,,0.543,external PyGeoprocessing component
+dali_small_30m_base,F_S,,,,,,0.572,external PyGeoprocessing component
+dali_small_30m_base,A,1362639,0.0,0.0,0.0,0.0,0.5308505999855697,external PyGeoprocessing component
+dali_small_30m_base,F_W,1362639,0.0,0.0,0.0,0.0,0.5427821000048425,external PyGeoprocessing component
+dali_small_30m_base,F_S,1362639,9.231668581666058e-09,3.323624140883024e-10,2.2611988359175108e-10,5.960464477539062e-07,0.5715437000035308,external PyGeoprocessing component
+dali_small_30m_base,D_dn,1342842,0.0,0.0,0.0,0.0,0.42158439999911934,external PyGeoprocessing component
+dali_small_30m_base,IC,1331858,6.097619098271375e-17,5.855133599052677e-18,1.507130060803992e-19,8.881784197001252e-16,,IC synthesized from PGP components
+hailiutu_30m_w1,A,,,,,,1.145,external PyGeoprocessing component
+hailiutu_30m_w1,F_W,,,,,,1.138,external PyGeoprocessing component
+hailiutu_30m_w1,F_S,,,,,,1.223,external PyGeoprocessing component
+hailiutu_30m_w1,A,2839717,0.0,0.0,0.0,0.0,1.1445298999897204,external PyGeoprocessing component
+hailiutu_30m_w1,F_W,2839717,0.0,0.0,0.0,0.0,1.1377755999856163,external PyGeoprocessing component
+hailiutu_30m_w1,F_S,2839717,2.2827909503267364e-09,4.881950524871245e-11,3.509774086753138e-11,1.9371509552001953e-07,1.222509799990803,external PyGeoprocessing component
+hailiutu_30m_w1,D_dn,2762322,0.0,0.0,0.0,0.0,0.8965515999880154,external PyGeoprocessing component
+hailiutu_30m_w1,IC,2728770,8.148132854331068e-17,8.470425932553347e-18,-2.874454669677815e-19,8.881784197001252e-16,,IC synthesized from PGP components

@@ -1,0 +1,23 @@
+{
+  "network_rows": 30,
+  "selection": [
+    {
+      "domain": "Hailiutu",
+      "grid": "30m",
+      "threshold_km2": 3.674661940736688,
+      "selection_method": "constant_stream_drop",
+      "status": "selected",
+      "elapsed_s": 92.2,
+      "n_candidates": 28
+    },
+    {
+      "domain": "DaliLarge",
+      "grid": "90m",
+      "threshold_km2": 9.047357242349298,
+      "selection_method": "piecewise_change_point",
+      "status": "constant_drop_not_met",
+      "elapsed_s": 32.6,
+      "n_candidates": 28
+    }
+  ]
+}

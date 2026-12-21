@@ -1,0 +1,57 @@
+{
+  "reachability": [
+    {
+      "case": "dali_small_30m_w1",
+      "m1_reachable": 1342842,
+      "pgp_reachable": 1342842,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "interior_sinks": 0,
+      "n_valid": 1362639,
+      "n_target": 10984,
+      "target_identical": true
+    },
+    {
+      "case": "dali_small_30m_base",
+      "m1_reachable": 1342842,
+      "pgp_reachable": 1342842,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "interior_sinks": 0,
+      "n_valid": 1362639,
+      "n_target": 10984,
+      "target_identical": true
+    },
+    {
+      "case": "hailiutu_30m_w1",
+      "m1_reachable": 2762322,
+      "pgp_reachable": 2762322,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "interior_sinks": 0,
+      "n_valid": 2839717,
+      "n_target": 33552,
+      "target_identical": true
+    }
+  ],
+  "timings": {
+    "dali_small_30m_w1": {
+      "A": 0.5488147999858484,
+      "F_W": 0.5292174000060186,
+      "F_S": 0.5715176000085194,
+      "D_dn": 0.4194984000059776
+    },
+    "dali_small_30m_base": {
+      "A": 0.5308505999855697,
+      "F_W": 0.5427821000048425,
+      "F_S": 0.5715437000035308,
+      "D_dn": 0.42158439999911934
+    },
+    "hailiutu_30m_w1": {
+      "A": 1.1445298999897204,
+      "F_W": 1.1377755999856163,
+      "F_S": 1.222509799990803,
+      "D_dn": 0.8965515999880154
+    }
+  }
+}

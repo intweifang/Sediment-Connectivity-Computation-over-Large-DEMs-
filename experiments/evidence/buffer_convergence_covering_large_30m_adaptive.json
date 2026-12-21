@@ -1,0 +1,372 @@
+{
+  "experiment_id": "BUF-COV-20261102",
+  "label": "large_30m_adaptive",
+  "source_dem": "30m.tif",
+  "source_dem_hash": {
+    "algorithm": "sha256",
+    "scope": "whole file",
+    "value": "ef0532588e07fcaa5d2795766c5b0abc556cbf48264742862f56ec83e1740102"
+  },
+  "source_dem_hash_head": {
+    "algorithm": "sha256",
+    "scope": "first 1048576 bytes",
+    "value": "c26b70dcba71e1c08a29146eba339c7daf989675dc3820e4e8574d712087a755"
+  },
+  "boundary": "边界_albers.shp",
+  "crs": "PROJCS[\"LP_Albers\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+  "crs_linear_unit": "metre",
+  "resolution_m": [
+    30.0,
+    30.0
+  ],
+  "threshold_domain_km2": 74.05684692262435,
+  "tolerances": {
+    "A_max_abs_m2": 1e-06,
+    "F_W_max_abs": 1e-09,
+    "F_S_max_abs": 1e-09,
+    "D_dn_max_abs": 1e-12,
+    "IC_max_abs": 1e-09,
+    "target_jaccard_min": 1.0,
+    "lost_reachable_max": 0,
+    "gained_reachable_max": 0
+  },
+  "ic_core_sha256": "5dcc587ee8953b685c065b6d80f024de4f4b077cb2e140ada2569a7c05a04904",
+  "buffers_km": [
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "reference_buffer_km": 20.0,
+  "truncated_any": false,
+  "status": "ok",
+  "runs": [
+    {
+      "buffer_km": 5.0,
+      "requested_bounds_m": [
+        332591.352,
+        3973192.135,
+        488236.92,
+        4068283.453
+      ],
+      "actual_bounds_m": [
+        332581.818,
+        3973198.137,
+        488221.818,
+        4068298.137
+      ],
+      "actual_window": [
+        8521,
+        6940,
+        5188,
+        3170
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        332581.81778461544,
+        0.0,
+        -30.0,
+        4068298.137463526
+      ],
+      "shape": [
+        3170,
+        5188
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 10273428,
+      "n_reporting_cells": 7546669,
+      "n_target_in_reporting": 17858,
+      "n_reporting_reachable": 7509963,
+      "valid_domain_sha256": "38648ad7fe713d5d8fd4d4041bf8f9673bec5a50c391bdfbe47600fe621c826b",
+      "elapsed_s": 85.58,
+      "usable": true
+    },
+    {
+      "buffer_km": 10.0,
+      "requested_bounds_m": [
+        327592.814,
+        3968196.47,
+        493236.712,
+        4073278.101
+      ],
+      "actual_bounds_m": [
+        327571.818,
+        3968188.137,
+        493201.818,
+        4073278.137
+      ],
+      "actual_window": [
+        8354,
+        6774,
+        5521,
+        3503
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        327571.81778461544,
+        0.0,
+        -30.0,
+        4073278.137463526
+      ],
+      "shape": [
+        3503,
+        5521
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 12786069,
+      "n_reporting_cells": 7546669,
+      "n_target_in_reporting": 17858,
+      "n_reporting_reachable": 7536464,
+      "valid_domain_sha256": "b883ba5329661d28c9872f7c2cb335caaf4e3d73daea94099d22ba0103efb6c6",
+      "elapsed_s": 108.49,
+      "usable": true
+    },
+    {
+      "buffer_km": 15.0,
+      "requested_bounds_m": [
+        322594.277,
+        3963200.804,
+        498236.505,
+        4078272.75
+      ],
+      "actual_bounds_m": [
+        322591.818,
+        3963208.137,
+        498241.818,
+        4078288.137
+      ],
+      "actual_window": [
+        8188,
+        6607,
+        5855,
+        3836
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        322591.81778461544,
+        0.0,
+        -30.0,
+        4078288.137463526
+      ],
+      "shape": [
+        3836,
+        5855
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 15300479,
+      "n_reporting_cells": 7546669,
+      "n_target_in_reporting": 17858,
+      "n_reporting_reachable": 7542976,
+      "valid_domain_sha256": "0dab867a600d101dfea543f9936006097a5d19a3495a04c2ccb37a0824110388",
+      "elapsed_s": 131.07,
+      "usable": true
+    },
+    {
+      "buffer_km": 20.0,
+      "requested_bounds_m": [
+        317595.739,
+        3958205.139,
+        503236.298,
+        4083267.399
+      ],
+      "actual_bounds_m": [
+        317581.818,
+        3958198.137,
+        503221.818,
+        4083268.137
+      ],
+      "actual_window": [
+        8021,
+        6441,
+        6188,
+        4169
+      ],
+      "transform": [
+        30.0,
+        0.0,
+        317581.81778461544,
+        0.0,
+        -30.0,
+        4083268.137463526
+      ],
+      "shape": [
+        4169,
+        6188
+      ],
+      "source_dem_bounds_m": [
+        76951.818,
+        3671998.137,
+        620161.818,
+        4276498.137
+      ],
+      "source_dem_shape": [
+        20150,
+        18107
+      ],
+      "truncated_by_source_extent": false,
+      "window_clipped": false,
+      "n_valid_in_buffer": 17854375,
+      "n_reporting_cells": 7546669,
+      "n_target_in_reporting": 17858,
+      "n_reporting_reachable": 7542976,
+      "valid_domain_sha256": "547991b0e7884a2118dd18bab648c3de05f1a4700b1e30da157e99aa82ce2777",
+      "elapsed_s": 154.27,
+      "usable": true
+    }
+  ],
+  "comparisons": [
+    {
+      "buffer_km": 5.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 7546669,
+      "A_max_abs": 1237026600.0,
+      "A_rmse": 26704691.88843871,
+      "A_bias": -576495.742982765,
+      "F_W_max_abs": 1237026600.0,
+      "F_W_rmse": 26704691.88843871,
+      "F_W_bias": -576495.742982765,
+      "F_S_max_abs": 417521878.09421635,
+      "F_S_rmse": 9013381.855481744,
+      "F_S_bias": -194579.15078259743,
+      "D_dn_max_abs": 2188728.852638629,
+      "D_dn_rmse": 20972.933796863323,
+      "D_dn_bias": 403.1289378513028,
+      "IC_max_abs": 1.3947326873206558,
+      "IC_rmse": 0.016748354338434007,
+      "IC_bias": -0.0003225672040482964,
+      "A_changed_cells": 3517,
+      "A_changed_cells_that_are_target": 3517,
+      "A_changed_cells_where_ic_is_finite": 0,
+      "lost_reachable": 33013,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": false,
+        "F_W": false,
+        "F_S": false,
+        "D_dn": false,
+        "IC": false,
+        "target": true,
+        "reachability": false
+      },
+      "converged": false
+    },
+    {
+      "buffer_km": 10.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 7546669,
+      "A_max_abs": 1007959500.0,
+      "A_rmse": 21759635.47067194,
+      "A_bias": -469742.817857786,
+      "F_W_max_abs": 1007959500.0,
+      "F_W_rmse": 21759635.47067194,
+      "F_W_bias": -469742.817857786,
+      "F_S_max_abs": 336758851.36806107,
+      "F_S_rmse": 7269885.196073036,
+      "F_S_bias": -156940.88083914475,
+      "D_dn_max_abs": 279961.64351983287,
+      "D_dn_rmse": 1734.5170602025391,
+      "D_dn_bias": 14.952586609067081,
+      "IC_max_abs": 0.23253867465725442,
+      "IC_rmse": 0.001576638136786588,
+      "IC_bias": -1.3645487466489492e-05,
+      "A_changed_cells": 3517,
+      "A_changed_cells_that_are_target": 3517,
+      "A_changed_cells_where_ic_is_finite": 0,
+      "lost_reachable": 6512,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": false,
+        "F_W": false,
+        "F_S": false,
+        "D_dn": false,
+        "IC": false,
+        "target": true,
+        "reachability": false
+      },
+      "converged": false
+    },
+    {
+      "buffer_km": 15.0,
+      "reference_buffer_km": 20.0,
+      "candidate_truncated": false,
+      "reference_truncated": false,
+      "n_shared_cells": 7546669,
+      "A_max_abs": 651926700.0,
+      "A_rmse": 14073667.985269336,
+      "A_bias": -303819.63272802875,
+      "F_W_max_abs": 651926700.0,
+      "F_W_rmse": 14073667.985269336,
+      "F_W_bias": -303819.63272802875,
+      "F_S_max_abs": 211870245.3776307,
+      "F_S_rmse": 4573814.033697832,
+      "F_S_bias": -98738.6160693048,
+      "D_dn_max_abs": 0.0,
+      "D_dn_rmse": 0.0,
+      "D_dn_bias": 0.0,
+      "IC_max_abs": 0.0,
+      "IC_rmse": 0.0,
+      "IC_bias": 0.0,
+      "A_changed_cells": 3517,
+      "A_changed_cells_that_are_target": 3517,
+      "A_changed_cells_where_ic_is_finite": 0,
+      "lost_reachable": 0,
+      "gained_reachable": 0,
+      "target_jaccard": 1.0,
+      "target_changed": 0,
+      "within_tolerance": {
+        "A": false,
+        "F_W": false,
+        "F_S": false,
+        "D_dn": true,
+        "IC": true,
+        "target": true,
+        "reachability": true
+      },
+      "converged": false
+    }
+  ]
+}
