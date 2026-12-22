@@ -24,7 +24,7 @@ plt.rcParams.update({
 })
 
 ROOT = pathlib.Path(r"D:\实验\DEM")
-OUT = ROOT / "返修" / "新图"
+OUT = pathlib.Path(__file__).resolve().parent
 OUT.mkdir(parents=True, exist_ok=True)
 cfg = ("大流域", "90m")
 thr_path = ROOT / f"result_{cfg[0]}" / "resolutions" / cfg[1] / "threshold"
@@ -60,16 +60,16 @@ left = xs <= x[kbest]
 ax.plot(xs[left], np.polyval(pl, xs[left]), color="#D55E00", lw=1.3, label="fitted segments")
 ax.plot(xs[~left], np.polyval(pr, xs[~left]), color="#D55E00", lw=1.3)
 ax.axvline(x[kbest], color="#555555", ls="--", lw=1.0)
-ax.annotate(f"breakpoint = {10**x[kbest]:.2f} km²", xy=(x[kbest], y.min()), xytext=(x[kbest] + 0.08, -0.35),
+ax.annotate(f"Breakpoint\n{10**x[kbest]:.2f} km²", xy=(x[kbest], y[kbest]), xytext=(x[kbest] + 0.09, 0.07),
             fontsize=9.5, color="#333333")
-ax.set_xlabel("log10 threshold (km²)")
-ax.set_ylabel("log10 drainage density (km km$^{-2}$)")
+ax.set_xlabel("log₁₀ threshold (km²)")
+ax.set_ylabel("log₁₀ drainage density (km km⁻²)")
 ax.set_title("Large domain, 90 m: piecewise change-point example", loc="left", fontsize=10.5)
-ax.legend(frameon=False, fontsize=9)
+ax.legend(frameon=False, fontsize=9, loc="lower left")
 ax.grid(color="#d6dbe0", lw=0.5, alpha=0.7)
 for s in ("top", "right"):
     ax.spines[s].set_visible(False)
-fig.savefig(OUT / "R1m3_piecewise_example.png", dpi=300, bbox_inches="tight")
+fig.savefig(OUT / "R1m3_piecewise_example.png", dpi=600, bbox_inches="tight")
 fig.savefig(OUT / "R1m3_piecewise_example.pdf", bbox_inches="tight")
 plt.close(fig)
 print("saved", OUT)
