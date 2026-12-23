@@ -1,0 +1,59 @@
+backend: rasterio
+target_crs: null
+
+inputs:
+  dems:
+    12.5m:
+      path: "${GULLYCONN_DATA_ROOT}/data2/merge.tif"
+      resolution_m: 12.5
+      source_crs: null
+    30m:
+      path: "${GULLYCONN_DATA_ROOT}/大中小流域实验数据/小流域/dem_30m.tif"
+      resolution_m: 30.0
+      source_crs: null
+    90m:
+      path: "${GULLYCONN_DATA_ROOT}/大中小流域实验数据/小流域/dem_90m.tif"
+      resolution_m: 90.0
+      source_crs: null
+    500m:
+      path: "${GULLYCONN_DATA_ROOT}/大中小流域实验数据/小流域/dem_500m.tif"
+      resolution_m: 500.0
+      source_crs: null
+  landcover:
+    path: "${GULLYCONN_DATA_ROOT}/大中小流域实验数据/小流域/landuse.tif"
+    source_crs: null
+
+output_dir: "${GULLYCONN_OUTPUT_ROOT}/12scene/小流域"
+
+thresholds:
+  fixed_km2: 5.0
+  forced_candidates_km2: [1.0, 3.0, 5.0, 10.0]
+  log_candidate_count: 24
+  min_segment_samples: 20
+  t_abs_limit: 2.0
+  max_threshold_km2: 100.0
+
+preprocess:
+  fill_depressions: true
+  slope_min: 0.005
+  slope_max: 10.0
+  ice_policy: exclude
+  ice_weight: 0.001
+  water_as_target: true
+  cycle_tolerance_fraction: 0.0
+
+runtime:
+  epsilon: 0.000001
+  mask_target_in_ic: true
+  boundary_width_pixels: 5
+
+weights:
+  overrides: {}
+
+experiments:
+  threads: [1]
+  block_sizes: []
+  performance_resolutions: []
+  common_area_min_fraction: 0.75
+  random_seed: 42
+  continue_on_resolution_error: false

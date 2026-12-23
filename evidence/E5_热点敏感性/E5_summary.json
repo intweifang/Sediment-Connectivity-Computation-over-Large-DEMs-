@@ -1,0 +1,50 @@
+{
+  "matrix_rows": 36,
+  "retention_rows": 54,
+  "reproduction": [
+    {
+      "scenario": "fixed_5km2_w1",
+      "candidate_grid": "90m",
+      "reference_grid": "30m",
+      "candidate_hotspots": 568,
+      "reference_hotspots": 525,
+      "intersection": 347,
+      "union": 746,
+      "jaccard": 0.4651474530831099,
+      "recall": 0.660952380952381
+    },
+    {
+      "scenario": "fixed_5km2_w1",
+      "candidate_grid": "500m",
+      "reference_grid": "30m",
+      "candidate_hotspots": 2325,
+      "reference_hotspots": 525,
+      "intersection": 127,
+      "union": 2723,
+      "jaccard": 0.04663973558575101,
+      "recall": 0.2419047619047619
+    },
+    {
+      "scenario": "adaptive_base",
+      "candidate_grid": "90m",
+      "reference_grid": "30m",
+      "candidate_hotspots": 659,
+      "reference_hotspots": 1123,
+      "intersection": 250,
+      "union": 1532,
+      "jaccard": 0.16318537859007834,
+      "recall": 0.2226179875333927
+    },
+    {
+      "scenario": "adaptive_base",
+      "candidate_grid": "500m",
+      "reference_grid": "30m",
+      "candidate_hotspots": 1938,
+      "reference_hotspots": 1123,
+      "intersection": 698,
+      "union": 2363,
+      "jaccard": 0.29538721963605585,
+      "recall": 0.6215494211932324
+    }
+  ]
+}

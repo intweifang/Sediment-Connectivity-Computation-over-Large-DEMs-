@@ -1,0 +1,58 @@
+input:
+  # 必填：水文分析使用的 GeoTIFF DEM。建议为米制投影、北向上栅格。
+  dem: "${GULLYCONN_DATA_ROOT}/DEM_test"
+ 
+  # 权重模式：
+  # auto          有 weight 路径时读栅格，否则 W=1
+  # constant      强制 W=1，最适合专利算法与性能对比
+  # raster        使用下方 weight 栅格
+  # dem_roughness 仅由 DEM 生成粗糙度权重，适合高分辨率裸地 DTM 的辅助试验
+  weight_mode: auto
+
+  # 可选：连续权重栅格，取值建议为 0~1。数值越大表示越利于泥沙输移。
+  weight: null
+
+  # 可选：目标区栅格。>0 的像元作为河网、沟道、出口或其他目标区。
+  # 未提供时，程序按汇流面积阈值自动生成河网目标区。
+  target: null
+
+output_dir: "${GULLYCONN_OUTPUT_ROOT}/ic_output"
+
+parameters:
+  # true：程序执行 Priority-Flood + epsilon 水文校正，可直接输入普通 DEM。
+  # 超大 DEM 若内存不足，建议先在 GIS 软件中填洼，然后改为 false。
+  fill_depressions: true
+
+  # 坡度为 Horn 3×3 算法得到的坡度正切值 m/m。
+  slope_min: 0.005
+  slope_max: 10.0
+
+  # 权重约束范围，禁止取 0，避免下坡阻抗分母为零。
+  weight_min: 0.001
+  weight_max: 1.0
+
+  # weight_mode=dem_roughness 时使用。窗口建议为奇数。
+  roughness_window_pixels: 5
+  roughness_lower_percentile: 2.0
+  roughness_upper_percentile: 98.0
+
+  # 未提供 target 时，以汇流面积阈值提取河网目标区。
+  target_area_threshold_km2: 5.0
+
+  epsilon: 0.000001
+  mask_target_in_ic: true
+
+experiments:
+  # 不要超过物理/逻辑 CPU 核心数。程序会自动补入 1 线程。
+  threads: [1, 2, 4, 8]
+
+  # 用于普通独立分块与双向边界状态传递对比。
+  block_sizes: [256, 512, 1024, 2048]
+  boundary_width_pixels: 5
+  run_naive_independent_blocks: true
+
+  # 传统逐像元完整路径追踪。小数据全量运行，大数据自动抽样并估算全量时间。
+  run_path_trace_baseline: true
+  path_trace_max_cells: 1000000
+  path_trace_sample_cells: 200000
+  random_seed: 42

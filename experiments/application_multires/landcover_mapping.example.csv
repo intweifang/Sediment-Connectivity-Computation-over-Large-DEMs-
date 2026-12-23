@@ -1,0 +1,12 @@
+class_code,class_name,weight,notes
+10,Tree cover,0.10,示例起点值；正式研究需结合植被和地表资料校准
+20,Shrubland,0.25,示例起点值
+30,Grassland,0.35,示例起点值
+40,Cropland,0.50,示例起点值；耕作方式会明显改变取值
+50,Built-up,0.70,仅表示输移通畅程度；若研究土壤泥沙源需另设源区掩膜
+60,Bare or sparse vegetation,0.90,示例起点值
+70,Snow and ice,0.05,通常不作为主要泥沙源
+80,Permanent water bodies,0.05,通常作为目标区或掩膜处理
+90,Herbaceous wetland,0.15,示例起点值
+95,Mangroves,0.10,示例起点值
+100,Moss and lichen,0.20,示例起点值

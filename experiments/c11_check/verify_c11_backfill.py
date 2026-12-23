@@ -6,8 +6,8 @@ quantity from the committed evidence files. A claim passes only when the value
 recomputed from the table equals the value quoted in the text at the quoted
 precision.
 
-    python experiments/evidence/verify_c11_backfill.py \
-        --remote-dir D:/work/remote_07079f5 \
+    python experiments/c11_check/verify_c11_backfill.py \
+        --remote-dir . \
         --out docs/2026-11-11_C11_回填稿数值核对.md
 """
 from __future__ import annotations
@@ -42,11 +42,11 @@ def main(argv=None):
     args = ap.parse_args(argv)
     root = args.remote_dir
 
-    ratios = load_csv(root / "experiments/evidence/fair_timing_orig_ratios.csv")
-    summary = load_csv(root / "experiments/evidence/fair_timing_orig_summary.csv")
-    components = load_csv(root / "experiments/evidence/m3m4_component_metrics.csv")
-    small = json.loads((root / "experiments/evidence/buffer_convergence_covering_small_30m.json").read_text(encoding="utf-8"))
-    middle = json.loads((root / "experiments/evidence/buffer_convergence_covering_middle_30m.json").read_text(encoding="utf-8"))
+    ratios = load_csv(root / "evidence/baseline/fair_timing_orig_ratios.csv")
+    summary = load_csv(root / "evidence/baseline/fair_timing_orig_summary.csv")
+    components = load_csv(root / "evidence/baseline/m3m4_component_metrics.csv")
+    small = json.loads((root / "evidence/baseline/buffer_convergence_covering_small_30m.json").read_text(encoding="utf-8"))
+    middle = json.loads((root / "evidence/baseline/buffer_convergence_covering_middle_30m.json").read_text(encoding="utf-8"))
     tex = (root / "paper/ijgi/template_reviewed.tex").read_text(encoding="utf-8")
 
     checks = []

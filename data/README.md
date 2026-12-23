@@ -9,4 +9,4 @@ The original rasters, clipped study rasters and full logs are not redistributed 
 - YRCC_LPLC 2022 land cover
 - ASF ALOS PALSAR RTC_HI_RES (RT1) ancillary elevation products
 
-For a local run, set the data root in the scripts and provide the DEMs, land-cover raster and watershed boundaries described in the manuscript Sections 2.1–2.2 and Supplementary Tables S10–S13.
+For a local run, set `GULLYCONN_DATA_ROOT` and provide the DEMs, land-cover raster and watershed boundaries described in `DATA_LAYOUT.md`, the manuscript Sections 2.1–2.2 and Supplementary Tables S10–S13.

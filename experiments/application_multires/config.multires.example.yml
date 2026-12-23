@@ -1,0 +1,58 @@
+backend: auto
+target_crs: null
+
+# 推荐：以重点水土流失区 SHP 自带的黄土高原 Albers 为唯一目标 CRS。
+# 水文计算使用外扩范围，最终地图和统计再按原多边形精确裁剪。
+study_area:
+  path: "${GULLYCONN_DATA_ROOT}/研究区/study_area_WGS84_Albers.shp"
+  source_crs: null
+  use_vector_crs_as_target: true
+  force_reproject: true
+  hydrology_buffer_m: 10000
+  final_exact_clip: true
+
+inputs:
+  dems:
+    12.5m: {path: "${GULLYCONN_DATA_ROOT}/12.5m/12.5m_clip.tif", resolution_m: 12.5, source_crs: null}
+    30m:   {path: "${GULLYCONN_DATA_ROOT}/30m/30m_clip.tif", resolution_m: 30, source_crs: null}
+    90m:   {path: "${GULLYCONN_DATA_ROOT}/90m/90m_clip.tif", resolution_m: 90, source_crs: null}
+    500m:  {path: "${GULLYCONN_DATA_ROOT}/500m/500m_clip.tif", resolution_m: 500, source_crs: null}
+  landcover:
+    path: "${GULLYCONN_DATA_ROOT}/landuse/2022landuse.tif"
+    source_crs: EPSG:4326
+
+output_dir: "${GULLYCONN_DATA_ROOT}/result"
+
+thresholds:
+  fixed_km2: 5.0
+  forced_candidates_km2: [1.0, 3.0, 5.0, 10.0]
+  log_candidate_count: 24
+  min_segment_samples: 20
+  t_abs_limit: 2.0
+  max_threshold_km2: 100.0
+
+preprocess:
+  fill_depressions: true
+  slope_min: 0.005
+  slope_max: 10.0
+  ice_policy: exclude
+  ice_weight: 0.001
+  water_as_target: true
+  cycle_tolerance_fraction: 0.0
+
+runtime:
+  epsilon: 0.000001
+  mask_target_in_ic: true
+  boundary_width_pixels: 5
+
+weights:
+  # 可按情景和类别覆盖默认权重，例如 base: {8: 0.25}。
+  overrides: {}
+
+experiments:
+  threads: [1, 2, 4, 8]
+  block_sizes: [256, 512, 1024]
+  performance_resolutions: ["12.5m", "30m"]
+  common_area_min_fraction: 0.75
+  random_seed: 42
+  continue_on_resolution_error: true

@@ -1,0 +1,9 @@
+jobs:
+  - name: city_01
+    config: config.city01.yml
+  - name: city_02
+    config: config.city02.yml
+  - name: city_03
+    config: config.city03.yml
+
+summary_csv: batch_summary.csv
